@@ -28,3 +28,8 @@ et de supprimer des tâches, avec un mode sombre et un mode clair.
 Galerie interactive des films du Studio Ghibli, développée avec React et utilisant une API REST pour récupérer et afficher dynamiquement les titres, les affiches et les descriptions des films.
 
 [Accéder au projet](https://github.com/amineAlgh/React-Movies-Card)
+### 4. React User Cards
+
+Application React permettant d'afficher dynamiquement des profils d'utilisateurs depuis l'API JSONPlaceholder, sous forme de cartes interactives avec un système de Like/Dislike, un champ de commentaire et des animations CSS.
+
+[Accéder au projet](https://github.com/amineAlgh/React-Random-Cards)
